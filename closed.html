@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Closed while you work</title>
+<link rel="icon" href="icons/32.png">
+<link rel="stylesheet" href="look.css">
+<style>
+body { min-height: 100vh; display: flex; align-items: flex-end; justify-content: center; gap: 24px; padding: 0 6vw; overflow: hidden auto; background: linear-gradient(var(--leaf) calc(100% - 60px), var(--moss) 0); }
+main { flex: 1 1 380px; max-width: 580px; align-self: center; padding: 40px 0 100px; display: flex; flex-direction: column; gap: 18px; }
+h1 { font-size: clamp(36px, 5vw, 58px); line-height: 1.05; letter-spacing: -.02em; }
+p { font-size: 20px; overflow-wrap: anywhere; }
+.acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+#duck { position: relative; flex: 0 1 400px; min-width: 0; padding: 0; border: 0; background: none; }
+#duck .bubble { font-size: 20px; max-width: 260px; padding: 10px 18px; }
+.body, .sign { transform-box: fill-box; transform-origin: 50% 100%; }
+#duck svg { display: block; width: 100%; height: auto; }
+@media (max-width: 760px) { body { flex-direction: column; align-items: center; gap: 0; } main { flex: 1 0 auto; padding: 40px 0 20px; } #duck { flex: none; width: 220px; } }
+</style>
+</head>
+<body>
+<main><h1 id="h"></h1><p id="p"></p><div class="acts" id="acts"></div></main>
+<button id="duck" type="button" aria-label="Poke the duck"></button>
+<script type="module" src="closed.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+@font-face { font-family: Bricolage; src: url(fonts/bricolage-grotesque-latin-700-normal.woff2); font-weight: 700; }
+@font-face { font-family: DM; src: url(fonts/dm-sans-latin-400-normal.woff2); font-weight: 400; }
+@font-face { font-family: DM; src: url(fonts/dm-sans-latin-500-normal.woff2); font-weight: 500; }
+@font-face { font-family: DM; src: url(fonts/dm-sans-latin-700-normal.woff2); font-weight: 700; }
+:root { --ink: #2F3A26; --moss: #4F6B37; --matcha: #8FAE57; --leaf: #D3E2B4; --sky: #CFE3EE; --grey: #56615A; --taro: #6C4FA3; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: #fff; font: 400 16px/1.45 DM, system-ui, sans-serif; }
+h1, h2, h3 { margin: 0; font-family: Bricolage, sans-serif; font-weight: 700; line-height: 1.15; }
+p { margin: 0; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--taro); outline-offset: 2px; }
+.btn { min-height: 46px; padding: 0 16px; border: 2px solid var(--ink); border-radius: 12px; background: #fff; font-weight: 700; box-shadow: 0 4px 0 var(--ink); margin-bottom: 4px; transition: transform .08s, box-shadow .08s; }
+.btn:active { transform: translateY(4px); box-shadow: 0 0 0 var(--ink); }
+.btn:hover { background: #EEF4E2; }
+.btn.dark { background: var(--moss); color: #fff; }
+.btn.dark:hover { background: #5B7A40; }
+.btn:disabled { opacity: .5; cursor: default; }
+input[type=text], textarea { width: 100%; min-height: 46px; padding: 10px 14px; border: 2px solid var(--ink); border-radius: 10px; background: #fff; }
+textarea { resize: none; display: block; }
+::placeholder { color: #69746C; opacity: 1; }
+.plain { padding: 0; border: 0; background: none; text-align: left; }
+.plain:hover { text-decoration: underline; }
+.small { font-size: 14px; color: var(--grey); }
+.bubble { position: absolute; z-index: 5; max-width: 170px; padding: 7px 12px; background: #fff; border: 2px solid var(--ink); border-radius: 14px; font-size: 15px; font-weight: 500; line-height: 1.25; pointer-events: none; transform-origin: 40% 100%; }
+.drop { position: fixed; top: 0; z-index: 9; border-radius: 50%; pointer-events: none; }
+.eyes { transform-box: fill-box; transform-origin: center; animation: blink 5s infinite; }
+@keyframes blink { 0%, 95%, 100% { transform: scaleY(1); } 97.5% { transform: scaleY(.1); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
